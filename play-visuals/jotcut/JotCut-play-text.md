@@ -8,7 +8,7 @@ JotCut: Video editor
 ## Short description (73/80)
 Edit reels fast. Pro colour and sound, effects that wow. No subscription.
 
-## Full description (3185/4000)
+## Full description (3255/4000)
 
 Edit fast, with every tool within reach.
 
@@ -38,6 +38,7 @@ TEXT THAT MOVES, CAPTIONS THAT WRITE THEMSELVES
 • Automatic captions in many languages, made on your phone
 • Animated text and caption presets, or save your own look
 • Fix, split, merge and retime every line, or save an .srt file
+• Arabic, Hebrew and other right-to-left languages read the right way
 • Pin text or a sticker to a face or an object and it follows along
 
 MUSIC AND VOICE
@@ -82,7 +83,7 @@ Part of the Jot family: JotMotion, JotScript, JotCue and JotMD.
 
 ---
 
-## What's new in 1.12.0 (397/500)
+## What's new in 1.12.0 (489/500)
 The biggest JotCut update yet, and every effect is now free.
 
 • Over a hundred effects and filters, all with keyframes
@@ -93,6 +94,8 @@ The biggest JotCut update yet, and every effect is now free.
 • Pin text and stickers to a face or object
 • Many more fonts and text presets
 • Studio: new transitions and DJI D-Log 2
+
+Fixed: Arabic and Hebrew captions now read right to left, and no more crash on Android 10.
 
 ---
 
